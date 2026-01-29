@@ -1,0 +1,15 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: chat-app
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/chat_app_db
+    username: emma
+    password: emma_pass
+
+  jpa:
+    hibernate:
+      ddl-auto: update

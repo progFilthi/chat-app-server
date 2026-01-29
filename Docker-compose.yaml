@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:latest
+    container_name: chat_app_pg
+    environment:
+      POSTGRES_DB: chat_app_db
+      POSTGRES_USER: emma
+      POSTGRES_PASSWORD: emma_pass
+      PGDATA: /var/lib/postgresql/data/pgdata
+    ports:
+      - '5432:5432'
+    volumes:
+      - chat_app_pg:/var/lib/postgresql/data
+
+volumes:
+  chat_app_pg:
